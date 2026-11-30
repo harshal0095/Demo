@@ -12,7 +12,7 @@ export function Header() {
     <div className="announcement">A little joy, delivered with love · Free shipping on orders above ₹1,999</div>
     <header className="header">
       <button className="icon-btn mobile-toggle" onClick={()=>setOpen(!open)} aria-label="Toggle menu">{open?<X/>:<Menu/>}</button>
-      <Link to="/" className="logo">blissta<span>✳</span><small>GIFTS MADE TO MEAN MORE</small></Link>
+      <Link to="/" className="logo">Bhavya Studio<span>✳</span><small>GIFTS MADE TO MEAN MORE</small></Link>
       <nav className={open?'nav open':'nav'}>
         {nav.map(([n,p])=><NavLink key={p} to={p} onClick={()=>setOpen(false)}>{n}{n==='Shop'||n==='Collections'?<ChevronDown size={12}/>:null}</NavLink>)}
         <Link to="/mystery-box" className="nav-highlight" onClick={()=>setOpen(false)}>Mystery Box <ArrowUpRight size={13}/></Link>
@@ -29,12 +29,12 @@ export function Header() {
 export function Footer() {
   return <footer className="footer">
     <div className="footer-top">
-      <div><Link to="/" className="logo footer-logo">blissta<span>✳</span></Link><p>Thoughtful things. Meaningful moments.<br/>Handmade with a whole lot of heart.</p><div className="socials"><a href="#instagram"><Instagram/></a><a href="#facebook"><Facebook/></a><a href="#youtube"><Youtube/></a></div></div>
+      <div><Link to="/" className="logo footer-logo">Bhavya Studio<span>✳</span></Link><p>Thoughtful things. Meaningful moments.<br/>Handmade with a whole lot of heart.</p><div className="socials"><a href="#instagram"><Instagram/></a><a href="#facebook"><Facebook/></a><a href="#youtube"><Youtube/></a></div></div>
       <div><h4>Explore</h4><Link to="/shop">Shop all</Link><Link to="/collections">Collections</Link><Link to="/flower-preservation">Flower preservation</Link><Link to="/workshops">Workshops</Link></div>
       <div><h4>Help & info</h4><Link to="/about">Our story</Link><Link to="/contact">Contact us</Link><Link to="/faq">FAQs</Link><Link to="/shipping">Shipping & returns</Link></div>
       <div><h4>Stay in the loop</h4><p>Fresh ideas, thoughtful gifts and little surprises.</p><form className="newsletter" onSubmit={e=>{e.preventDefault();alert('Thank you for subscribing!')}}><input type="email" required placeholder="Your email address"/><button>Join us</button></form></div>
     </div>
-    <div className="footer-bottom"><span>© 2026 Blissta. All rights reserved.</span><span>Made with ♡ for meaningful moments</span><span><Link to="/privacy">Privacy</Link> · <Link to="/terms">Terms</Link></span></div>
+    <div className="footer-bottom"><span>© 2026 Bhavya Studio. All rights reserved.</span><span>Made with ♡ for meaningful moments</span><span><Link to="/privacy">Privacy</Link> · <Link to="/terms">Terms</Link></span></div>
   </footer>
 }
 

@@ -1,4 +1,4 @@
-# Blissta-inspired premium storefront (frontend)
+# Bhavya Studio premium storefront (frontend)
 
 A responsive React + Vite storefront concept inspired by the reference direction discussed in the brief. It uses an original warm ivory, dusty rose, sage and deep-burgundy visual system.
 
