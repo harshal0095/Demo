@@ -1,0 +1,16 @@
+export const products = [
+  {id:1, name:'Forever Flower Dome', category:'Flower Preservation', price:1999, oldPrice:2499, tag:'Bestseller', image:'https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=900&q=85', desc:'A timeless keepsake that keeps your favourite blooms close, beautifully preserved in a glass dome.'},
+  {id:2, name:'Resin Rose Frame', category:'Resin Art', price:1499, oldPrice:1899, tag:'Loved', image:'https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=85', desc:'A delicate floral composition captured in crystal-clear resin and made to brighten your space.'},
+  {id:3, name:'Custom Portrait Frame', category:'Personalized Gifts', price:1299, oldPrice:1699, tag:'Personalise', image:'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=85', desc:'A custom illustrated keepsake created from your favourite memory or photograph.'},
+  {id:4, name:'Flower Keepsake Box', category:'Flower Preservation', price:1799, oldPrice:2299, tag:'New', image:'https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=900&q=85', desc:'A thoughtful keepsake box for the flowers and little moments you never want to forget.'},
+  {id:5, name:'Heart Resin Keepsake', category:'Resin Art', price:999, oldPrice:1299, tag:'Gift pick', image:'https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=900&q=85', desc:'A heart-shaped resin keepsake, handcrafted with care for someone special.'},
+  {id:6, name:'Petal Memory Tray', category:'Home Decor', price:1599, oldPrice:1999, tag:'Handmade', image:'https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=900&q=85', desc:'A beautiful functional tray with a soft floral touch for your everyday rituals.'},
+  {id:7, name:'Bloom Gift Hamper', category:'Gifting', price:2199, oldPrice:2699, tag:'Curated', image:'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=900&q=85', desc:'A ready-to-gift collection of little joys, thoughtfully wrapped and beautifully presented.'},
+  {id:8, name:'Mini Resin Art Kit', category:'DIY Art Kits', price:899, oldPrice:1099, tag:'Create at home', image:'https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=85', desc:'Everything you need to begin your own colourful resin art journey at home.'}
+]
+export const workshops = [
+  {id:1,name:'Resin Art Workshop',type:'Offline Class',price:1499,image:'https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=85',desc:'Learn the foundations of resin art with guided, hands-on practice.'},
+  {id:2,name:'Wine Glass Painting',type:'Offline Class',price:1199,image:'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=85',desc:'Turn everyday glassware into a personal work of art.'},
+  {id:3,name:'Textured Art Masterclass',type:'Online Course',price:999,image:'https://images.unsplash.com/photo-1460661419201-fd4ce02a08ab?auto=format&fit=crop&w=900&q=85',desc:'Explore texture, layering and composition at your own pace.'}
+]
+export const money = n => '₹' + Number(n).toLocaleString('en-IN')
